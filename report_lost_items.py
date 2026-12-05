@@ -51,12 +51,12 @@ def report_lost_item(item_records):
 
     lost_item = {
         "item_id": item_id,
-        "name": name,
+        "item_name": name,
         "category": category,
         "description": description,
         "location": location,
         "date_reported": date_reported,
-        "type": "Lost",
+        "record_type": "Lost",
         "status": "Lost"
     }
     item_records.append(lost_item)
