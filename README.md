@@ -174,19 +174,7 @@ The group also learned how to use functions, lists, dictionaries, and exception 
 
 Through developing and testing the system, the group gained practical experience in Python programming, debugging, teamwork, and using GitHub to collaborate on a shared project.
 
-## 11. AI Assistance Disclosure and References
-
-ChatGPT was used as an educational support tool during the development of this project.
-
-It assisted with explaining Python programming concepts, understanding code structure, identifying and correcting errors, and providing guidance during testing and integration.
-
-The group members reviewed, implemented, tested, and modified the program as part of the development process.
-
-**Reference:**
-
-OpenAI. (2026). *ChatGPT* [Large language model]. [https://chatgpt.com/](https://chatgpt.com/)
-
-## 12. Declaration of Authorship
+## 11. Declaration of Authorship
 
 We declare that this project represents the collaborative work of the four group members. Each member contributed to the development, testing, and completion of the Lost and Found Management System.
 
